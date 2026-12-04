@@ -427,21 +427,24 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 }
 
 /* ---------- music page ---------- */
-
+/* compact list: small square cover on the left, title and details beside it */
+.music { max-width: 760px; margin-top: 48px; }
 .release {
   display: grid;
-  grid-template-columns: minmax(180px, 320px) 1fr;
-  gap: 32px;
-  padding: 24px 0 32px;
-  border-top: 1px solid var(--rule);
+  grid-template-columns: 132px 1fr;
+  gap: 24px;
+  padding: 16px 0;
+  border-top: 1px solid #222;
 }
-.release + .release { margin-top: 8px; }
-.release h2 { font-size: 24px; font-weight: 400; letter-spacing: -0.01em; }
-.release .meta { margin: 6px 0 16px; }
-.release .desc { font-size: 15px; max-width: 34em; }
-.release .links { margin-top: 14px; font-family: var(--mono); font-size: 12px; display: flex; gap: 16px; flex-wrap: wrap; }
-.release .player { margin-top: 20px; }
-.release .player iframe { width: 100%; border: 0; height: 120px; }
+.music .group-title + .release { border-top: 0; padding-top: 4px; }
+.release .cover { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: #0b0b0b; }
+.release .cover:hover { background: #0b0b0b; }
+.release .cover img { width: 100%; height: 100%; object-fit: cover; }
+.release .cover.blank { border: 1px solid #333; display: flex; align-items: flex-end; padding: 10px; }
+.release .cover.blank span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.release h3 { font-size: 20px; font-weight: 400; line-height: 1.25; }
+.release .rel-sub { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
+.release .meta { margin-top: 10px; }
 
 /* ---------- footer ---------- */
 
@@ -481,7 +484,8 @@ a:hover { background: var(--mark); color: var(--on-mark); }
   .events.compact .date { grid-column: auto; }
 
   .media.two { grid-template-columns: 1fr; }
-  .release { grid-template-columns: 1fr; gap: 16px; }
+  .release { grid-template-columns: 96px 1fr; gap: 16px; }
+  .music { margin-top: 24px; }
 }
 
 /* a card with no photo yet: an empty dark tile with a small mono label */

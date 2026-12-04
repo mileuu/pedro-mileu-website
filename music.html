@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=52">
+  <link rel="stylesheet" href="style.css?v=53">
 </head>
 <body>
 
@@ -28,65 +28,46 @@
     </nav>
   </header>
 
-  <section class="section">
-    <div class="label">_music</div>
-    <div class="lead">
-      <p>to fill</p>
-    </div>
-  </section>
+  <main class="music">
+    <h2 class="group-title">_releases</h2>
 
-  <section class="section">
-    <div class="label">_releases</div>
-    <div>
+    <!-- Copy an <article class="release"> block to add a release.
+         No cover yet? keep <div class="cover blank"><span>2027</span></div> -->
+    <article class="release">
+      <div class="cover blank"><span>april 2027</span></div>
+      <div>
+        <h3>Guro Kverndokk + Pedro Mileu</h3>
+        <p class="rel-sub">forthcoming</p>
+        <ul class="meta">
+          <li><span>release</span>April 2027</li>
+          <li><span>label</span>CASE RECORDS, Oslo</li>
+        </ul>
+      </div>
+    </article>
 
-      <!-- Copy an <article class="release"> block to add a release -->
-      <article class="release">
-        <img src="images/release-1.svg" alt="">
-        <div>
-          <h2>to fill</h2>
-          <ul class="meta">
-            <li><span>year</span>xxxx</li>
-            <li><span>label</span>to fill</li>
-            <li><span>format</span>to fill</li>
-          </ul>
-          <p class="desc">to fill</p>
-          <!-- links, e.g. <div class="links"><a href="https://...">bandcamp ↗</a></div> -->
-          <!-- PLAYER: paste your Bandcamp / SoundCloud embed <iframe> here -->
-        </div>
-      </article>
+    <article class="release">
+      <div class="cover blank"><span>2027</span></div>
+      <div>
+        <h3>i swallow noise to stay quiet</h3>
+        <p class="rel-sub">album by Pedro Mileu and Bárbara Cotrim</p>
+        <ul class="meta">
+          <li><span>release</span>2027</li>
+        </ul>
+      </div>
+    </article>
 
-      <article class="release">
-        <img src="images/release-2.svg" alt="">
-        <div>
-          <h2>to fill</h2>
-          <ul class="meta">
-            <li><span>year</span>xxxx</li>
-            <li><span>label</span>to fill</li>
-            <li><span>format</span>to fill</li>
-          </ul>
-          <p class="desc">to fill</p>
-          <!-- links, e.g. <div class="links"><a href="https://...">bandcamp ↗</a></div> -->
-          <!-- PLAYER: paste your Bandcamp / SoundCloud embed <iframe> here -->
-        </div>
-      </article>
-
-      <article class="release">
-        <img src="images/release-3.svg" alt="">
-        <div>
-          <h2>to fill</h2>
-          <ul class="meta">
-            <li><span>year</span>xxxx</li>
-            <li><span>label</span>to fill</li>
-            <li><span>format</span>to fill</li>
-          </ul>
-          <p class="desc">to fill</p>
-          <!-- links, e.g. <div class="links"><a href="https://...">bandcamp ↗</a></div> -->
-          <!-- PLAYER: paste your Bandcamp / SoundCloud embed <iframe> here -->
-        </div>
-      </article>
-
-    </div>
-  </section>
+    <article class="release">
+      <a class="cover" href="https://reallysound.bandcamp.com/album/various-artists-really-sound"><img src="images/really-sound-cover.jpg" alt="Cover of the Really Sound compilation"></a>
+      <div>
+        <h3>Really Sound</h3>
+        <p class="rel-sub"><a href="https://reallysound.bandcamp.com/album/various-artists-really-sound">compilation, Really Sound ↗</a></p>
+        <ul class="meta">
+          <li><span>released</span>10.07.2026</li>
+          <li><span>track</span><a href="https://reallysound.bandcamp.com/track/guro-kverndokk-pedro-mileu-sea-eagle-freshness-you-my-day">Guro Kverndokk + Pedro Mileu – sea-eagle, freshness, you, my day</a> 04:40</li>
+        </ul>
+      </div>
+    </article>
+  </main>
 
   <footer class="site-footer">
     <span>© 2026 pedro mileu</span>
