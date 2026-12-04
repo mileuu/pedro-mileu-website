@@ -297,7 +297,7 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .work-title { order: 2; }
 .work-body { order: 3; margin-top: -8px; }
 .work-video { order: 4; margin-top: 8px; }
-.thumbs { order: 5; }
+.thumbs, .work-gallery { order: 5; }
 
 .work-main img { width: 100%; }
 .work-title .back { font-family: var(--mono); font-size: 12px; }
@@ -380,6 +380,7 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 }
 .lightbox[open] { display: flex; align-items: center; justify-content: center; }
 .lightbox::backdrop { background: transparent; }
+.work-gallery .caption { margin-top: 10px; }
 .lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
 
 /* computers: side index + one reading column */
