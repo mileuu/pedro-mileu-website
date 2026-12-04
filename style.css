@@ -538,3 +538,5 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 }
 .index-layout > main { min-width: 0; }   /* lets the sideways row scroll instead of widening the page */
 .slider { max-width: 100%; }
+/* wide screens: always four cards across, so both rows line up */
+@media (min-width: 1100px) { .grid:not(.scroll) { grid-template-columns: repeat(4, 1fr); } }
