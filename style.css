@@ -488,3 +488,24 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .card .thumb.blank { background: #0b0b0b; border: 1px solid #333; display: flex; align-items: flex-end; padding: 12px; }
 .card .thumb.blank span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
 .card:hover .thumb.blank { border-color: var(--link); }
+
+/* ensemble name right under the title (The Vacuumcleaners pages) */
+.work-by { font-size: 19px; color: #c6c6c2; margin-top: 4px; }
+
+/* bigger gallery (seven photos): one wide on top, then the rest in squares (phone)
+   or a row of landscape crops and a row of tall ones (desktop) */
+.thumbs.mixed a, .thumbs.mixed:has(> a:nth-child(4)) a:last-child { grid-column: auto; aspect-ratio: 1 / 1; }
+.thumbs.mixed a:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+.thumbs.mixed a:last-child:nth-child(even) { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+@media (min-width: 721px) {
+  .thumbs.mixed, .thumbs.mixed:has(> a:nth-child(4)) { grid-template-columns: repeat(3, 1fr); }
+  .thumbs.mixed a { aspect-ratio: 4 / 3; }
+  .thumbs.mixed a:nth-child(n+5) { aspect-ratio: 4 / 5; }
+  .thumbs.mixed a:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  .thumbs.mixed a:last-child:nth-child(even),
+  .thumbs.mixed:has(> a:nth-child(4)) a:last-child { grid-column: auto; aspect-ratio: 4 / 5; }
+}
+
+/* long meta lines (credits) wrap under the value, not under the label */
+.meta li { padding-left: 96px; text-indent: -96px; }
+.meta li span { text-indent: 0; }
