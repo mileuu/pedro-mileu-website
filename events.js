@@ -24,4 +24,14 @@
     li.textContent = "new dates soon";
     up.appendChild(li);
   }
+
+  // fade at the bottom of the scrolling _previous list until you reach its end
+  var hint = document.querySelector(".scroll-hint");
+  function edge() {
+    var end = past.scrollTop + past.clientHeight >= past.scrollHeight - 2;
+    past.classList.toggle("at-end", end);
+    if (hint) hint.classList.toggle("gone", end);
+  }
+  past.addEventListener("scroll", edge);
+  edge();
 })();

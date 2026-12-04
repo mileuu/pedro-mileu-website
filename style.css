@@ -114,7 +114,7 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 
 .home .hero { position: sticky; top: 100px; }   /* below the fixed menu */
 
-.home-text section { margin-top: 48px; }
+.home-text section { margin-top: 32px; }
 .home-text .label { font-weight: 400; padding-top: 0; margin-bottom: 10px; }
 
 /* three short lines, each on its own row */
@@ -177,15 +177,30 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .events.compact .what { font-size: 15px; }
 .events .tag { font-family: var(--mono); font-size: 11px; color: var(--muted); }
 
-/* linked events: plain text that lights up yellow on hover, with a small arrow */
+/* linked events: plain text with a small arrow; on hover just a thin underline */
 .events .what a { text-decoration: none; }
 .events .what a::after { content: " ↗"; font-family: var(--mono); font-size: 11px; color: var(--muted); }
-.events .what a:hover .tag,
-.events .what a:hover .where,
-.events .what a:hover::after { color: inherit; }
+.events .what a:hover { background: none; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* _previous scrolls inside its own box so the home page stays one screen tall;
+   a soft fade at the bottom shows there is more (removed once scrolled to the end) */
+.events.scroll {
+  max-height: 124px;        /* sized so the home page is as tall as before */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent);
+          mask-image: linear-gradient(to bottom, #000 78%, transparent);
+}
+.events.scroll.at-end { -webkit-mask-image: none; mask-image: none; }
+.label .scroll-hint { float: right; color: var(--muted); transition: opacity .3s; }
+.label .scroll-hint.gone { opacity: 0; }
+.events.scroll::-webkit-scrollbar { width: 6px; }
+.events.scroll::-webkit-scrollbar-thumb { background: #444; }
 .events li.none { display: block; color: var(--muted); font-size: 15px; }
 
-.events-block + .events-block { margin-top: 56px; }
+
 
 /* ---------- portfolio index ---------- */
 
