@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=54">
+  <link rel="stylesheet" href="style.css?v=55">
 </head>
 <body>
 
@@ -53,7 +53,11 @@
       <p class="intro">Selected works: installations, performances and audio-visual pieces, 2022–2026.</p>
 
       <h2 class="group-title">_selected works</h2>
-      <div class="grid">
+      <!-- same sideways row as the performances: four across on a computer, swipe/arrows on phones -->
+      <div class="slider">
+      <button class="slide-btn prev" type="button" aria-label="Previous works">←</button>
+      <button class="slide-btn next" type="button" aria-label="More works">→</button>
+      <div class="grid scroll">
         <a class="card" href="works/it-never-left.html">
           <div class="thumb"><img src="images/it-never-left-cover.jpg" alt=""></div>
           <h4>it never left from where we started</h4>
@@ -74,6 +78,7 @@
           <h4>Invisível</h4>
           <p>sound installation</p>
         </a>
+      </div>
       </div>
 
       <h2 class="group-title">_selected performances</h2>
@@ -123,6 +128,6 @@
     </nav>
   </footer>
 
-  <script src="portfolio.js?v=54"></script>
+  <script src="portfolio.js?v=55"></script>
 </body>
 </html>
