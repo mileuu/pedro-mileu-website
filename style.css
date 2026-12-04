@@ -175,6 +175,17 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .events.compact .title { font-size: 15px; }
 .events.compact .where { color: var(--muted); }
 .events.compact .what { font-size: 15px; }
+.events .tag { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+
+/* linked events: plain text that lights up yellow on hover, with a small arrow */
+.events .what a { text-decoration: none; }
+.events .what a::after { content: " ↗"; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.events .what a:hover .tag,
+.events .what a:hover .where,
+.events .what a:hover::after { color: inherit; }
+.events li.none { display: block; color: var(--muted); font-size: 15px; }
+
+.events-block + .events-block { margin-top: 56px; }
 
 /* ---------- portfolio index ---------- */
 

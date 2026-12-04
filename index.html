@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=42">
+  <link rel="stylesheet" href="style.css?v=43">
 </head>
 <body>
 
@@ -47,40 +47,103 @@
         <p>based in Berlin</p>
       </div>
 
-      <section>
+      <!-- EVENTS: newest first. Each <li> has data-end="YYYY-MM-DD" (the last day of the event).
+           Put new events in either list: events.js moves each one to _upcoming or _previous
+           by its date, so past events drop into _previous on their own.
+           Tag in [brackets], then title, then venue and city (venue and city show in grey).
+           Wrap the text in <a href="..."> to make it a link. -->
+      <section class="events-block">
         <h2 class="label">_upcoming</h2>
-        <!-- Copy an <li> block to add an event. Add a link with:
-             <span class="title"><a href="https://...">Event name</a></span> -->
-        <ul class="events compact">
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <ul class="events compact" id="upcoming">
+        <li data-end="2027-05-05">
+          <span class="date">05.05.27</span>
+          <span class="what"><a href="https://www.facebook.com/events/1056165914146855"><span class="tag">[Live]</span> <span class="title">Improvised and Experimental nº 315 w/ esil &amp; Tom Varvill</span>, <span class="where">Hošek Contemporary, Berlin</span></a></span>
         </li>
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <li data-end="2027-02-06">
+          <span class="date">06.02.27</span>
+          <span class="what"><span class="tag">[Live]</span> <span class="title">ZDB</span>, <span class="where">Lisboa</span></span>
+        </li>
+        <li data-end="2027-01-25">
+          <span class="date">25.01.27</span>
+          <span class="what"><a href="https://www.ctm-festival.de/events/event-detail/portale-2027"><span class="tag">[Film Premiere]</span> <span class="title">CTM Festival</span>, <span class="where">Zeiss-Großplanetarium, Berlin</span></a></span>
         </li>
         </ul>
       </section>
 
-      <section>
+      <section class="events-block">
         <h2 class="label">_previous</h2>
-        <ul class="events compact past">
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <ul class="events compact past" id="previous">
+        <li data-end="2026-11-28">
+          <span class="date">28.11.26</span>
+          <span class="what"><a href="https://www.instagram.com/p/DgCkJDKiEA0/?img_index=1"><span class="tag">[Live AV]</span> <span class="title">Zwitschermaschine</span>, <span class="where">Berlin</span></a></span>
         </li>
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <li data-end="2026-11-06">
+          <span class="date">06.11.26</span>
+          <span class="what"><a href="https://versuchshaus.org/termin/one-eyed-starfish"><span class="tag">[Live]</span> <span class="title">one-eyed starfish</span>, <span class="where">VersuchsHaus, Lübeck</span></a></span>
         </li>
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <li data-end="2026-10-07">
+          <span class="date">07.10.26</span>
+          <span class="what"><a href="https://www.instagram.com/p/DeAq183Nibh/"><span class="tag">[Live]</span> <span class="title">w/ Bárbara Cotrim</span>, <span class="where">Hörbar, Hamburg</span></a></span>
         </li>
-        <li>
-          <span class="date">xx.xx.xxxx</span>
-          <span class="what"><span class="title">to fill</span>, <span class="where">to fill</span></span>
+        <li data-end="2026-09-28">
+          <span class="date">28.09.26</span>
+          <span class="what"><a href="https://www.hhi.fraunhofer.de/en/events/sounds-at-time-lab-av-showcase-at-fraunhofer-hhi.html"><span class="tag">[180º Film Screening]</span> <span class="title">Fraunhofer HHI</span>, <span class="where">Berlin</span></a></span>
+        </li>
+        <li data-end="2026-07-19">
+          <span class="date">19.07.26</span>
+          <span class="what"><a href="https://about.sounds.berlin/portfolio/slack2026/"><span class="tag">[Live]</span> <span class="title">UdK Rundgang</span>, <span class="where">Berlin</span></a></span>
+        </li>
+        <li data-end="2026-07-18">
+          <span class="date">18.07.26</span>
+          <span class="what"><a href="https://about.sounds.berlin/portfolio/slack2026/"><span class="tag">[Live]</span> <span class="title">w/ Guro Kverndokk</span>, <span class="where">UdK Rundgang, Berlin</span></a></span>
+        </li>
+        <li data-end="2026-07-19">
+          <span class="date">17-19.07.26</span>
+          <span class="what"><a href="https://www.udk-berlin.de/en/courses/sound-studies-and-sonic-arts-master-of-arts/news-events/17-19-july-2026-sounds-rundgang/"><span class="tag">[installation]</span> <span class="title">to remain here</span>, <span class="where">UdK Rundgang, Berlin</span></a></span>
+        </li>
+        <li data-end="2026-07-15">
+          <span class="date">15.07.26</span>
+          <span class="what"><a href="https://after.berlin/events/release-really-sound-udk-sound-studies-and-sonic-arts-compilation-2026"><span class="tag">[Release]</span> <span class="title">Really Sound Compilation</span>, <span class="where">After, Berlin</span></a></span>
+        </li>
+        <li data-end="2026-05-07">
+          <span class="date">07.05.26</span>
+          <span class="what"><a href="https://www.unser-luebeck.de/magazin/musik/ankuendigungen/7830-brahms-festival-performance-one-eyed-starfish"><span class="tag">[Live]</span> <span class="title">one-eyed starfish</span>, <span class="where">Brahms Festival, Lübeck</span></a></span>
+        </li>
+        <li data-end="2026-03-13">
+          <span class="date">13.03.26</span>
+          <span class="what"><a href="https://www.instagram.com/p/DUWL1vWCPB0/"><span class="tag">[Live]</span> <span class="title">w/ Guro Kverndokk</span>, <span class="where">Zwitschermaschine, Berlin</span></a></span>
+        </li>
+        <li data-end="2025-11-01">
+          <span class="date">01.11.25</span>
+          <span class="what"><a href="https://www.instagram.com/p/DPB_fAEDDT0/"><span class="tag">[Live]</span> <span class="title">The Vacuumcleaners Ensemble</span>, <span class="where">Schuppen 6, Lübeck</span></a></span>
+        </li>
+        <li data-end="2025-07-29">
+          <span class="date">27-29.07.25</span>
+          <span class="what"><a href="https://internationales-musikinstitut.de/de/ferienkurse/reader/rainforest-iv/"><span class="tag">[installation]</span> <span class="title">Rainforest IV</span>, <span class="where">Centralstation (Halle), Darmstadt</span></a></span>
+        </li>
+        <li data-end="2025-06-25">
+          <span class="date">25.06.25</span>
+          <span class="what"><span class="tag">[Live]</span> <span class="title">w/ Guilherme Raminhos</span>, <span class="where">Bauhaus, Weimar</span></span>
+        </li>
+        <li data-end="2025-05-09">
+          <span class="date">09.05.25</span>
+          <span class="what"><a href="https://www.instagram.com/p/DMDQgXvIFWG/?img_index=1"><span class="tag">[Live]</span> <span class="title">The Vacuumcleaners Ensemble</span>, <span class="where">Brahms Festival, Lübeck</span></a></span>
+        </li>
+        <li data-end="2025-01-01">
+          <span class="date">01.01.25</span>
+          <span class="what"><a href="https://www.unser-luebeck.de/magazin/musik/ankuendigungen/7550-musikhochschule-luebeck-oeffentlicher-possehl-wettbewerb-open-space-zeigt-aktuelle-musikalische-auffuehrungskonzepte"><span class="tag">[Live]</span> <span class="title">The Vacuumcleaners Ensemble</span>, <span class="where">Possehl-Wettbewerb, Lübeck</span></a></span>
+        </li>
+        <li data-end="2024-12-10">
+          <span class="date">10.12.24</span>
+          <span class="what"><span class="tag">[installation]</span> <span class="title">Invisível</span>, <span class="where">SRH, Berlin</span></span>
+        </li>
+        <li data-end="2024-10-02">
+          <span class="date">02.10.24</span>
+          <span class="what"><a href="https://soundcinema.eu/archiv/#2024"><span class="tag">[Release]</span> <span class="title">SoundCinema Festival</span>, <span class="where">Düsseldorf</span></a></span>
+        </li>
+        <li data-end="2024-05-10">
+          <span class="date">10.05.24</span>
+          <span class="what"><span class="tag">[Live]</span> <span class="title">forTuna Ensemble</span>, <span class="where">Solizentrum, Lübeck</span></span>
         </li>
         </ul>
       </section>
@@ -98,6 +161,7 @@
     </nav>
   </footer>
 
-  <script src="hero-feedback.js?v=42"></script>
+  <script src="events.js?v=43"></script>
+  <script src="hero-feedback.js?v=43"></script>
 </body>
 </html>
