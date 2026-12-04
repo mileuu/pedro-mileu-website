@@ -167,14 +167,17 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .events.past .title { font-size: 15px; }
 
 /* compact version used on the home page: date → title, venue */
+/* dense: no lines between events, tight rows, so every event fits without a long page */
+.events.compact { padding-top: 6px; }
 .events.compact li {
   grid-template-columns: 92px 1fr;
   gap: 12px;
-  padding: 7px 0 8px;
+  padding: 3px 0 4px;
+  border-bottom: 0;
 }
 .events.compact .title { font-size: 15px; }
 .events.compact .where { color: var(--muted); }
-.events.compact .what { font-size: 15px; }
+.events.compact .what { font-size: 14px; }
 .events .tag { font-family: var(--mono); font-size: 11px; color: var(--link); }   /* [Live], [Release] … in purple */
 .events .city { color: var(--muted); }
 
