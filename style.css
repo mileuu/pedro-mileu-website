@@ -275,7 +275,7 @@ a:hover { background: var(--mark); color: var(--on-mark); }
   font-size: 12px;
   line-height: 1.7;
 }
-.meta span { color: var(--muted); display: inline-block; min-width: 80px; }
+.meta span { color: var(--muted); display: inline-block; min-width: 96px; }
 
 .media { margin-top: 56px; display: grid; gap: 24px; }
 .media.two { grid-template-columns: 1fr 1fr; }
@@ -483,3 +483,8 @@ a:hover { background: var(--mark); color: var(--on-mark); }
   .media.two { grid-template-columns: 1fr; }
   .release { grid-template-columns: 1fr; gap: 16px; }
 }
+
+/* a card with no photo yet: an empty dark tile with a small mono label */
+.card .thumb.blank { background: #0b0b0b; border: 1px solid #333; display: flex; align-items: flex-end; padding: 12px; }
+.card .thumb.blank span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.card:hover .thumb.blank { border-color: var(--link); }
