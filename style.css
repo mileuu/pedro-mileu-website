@@ -509,3 +509,32 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 /* long meta lines (credits) wrap under the value, not under the label */
 .meta li { padding-left: 96px; text-indent: -96px; }
 .meta li span { text-indent: 0; }
+
+/* performances row: four cards across, the rest reached by scrolling sideways */
+.slider { position: relative; }
+.grid.scroll {
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  grid-auto-columns: calc((100% - 3 * 24px) / 4);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.grid.scroll::-webkit-scrollbar { display: none; }
+.grid.scroll .card { scroll-snap-align: start; }
+.slide-btn {
+  position: absolute; top: calc((100% - 60px) / 2); z-index: 2;
+  font-family: var(--mono); font-size: 16px; line-height: 1;
+  width: 36px; height: 36px; border: 0; cursor: pointer;
+  background: var(--mark); color: var(--on-mark);
+}
+.slide-btn.next { right: -18px; }
+.slide-btn.prev { left: -18px; }
+.slide-btn[hidden] { display: none; }
+@media (max-width: 720px) {
+  .grid.scroll { grid-auto-columns: 78%; gap: 16px; }
+  .slide-btn.next { right: 0; }
+  .slide-btn.prev { left: 0; }
+}
+.index-layout > main { min-width: 0; }   /* lets the sideways row scroll instead of widening the page */
+.slider { max-width: 100%; }
