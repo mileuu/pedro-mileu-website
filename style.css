@@ -544,3 +544,9 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .slider { max-width: 100%; }
 /* wide screens: always four cards across, so both rows line up */
 @media (min-width: 1100px) { .grid:not(.scroll) { grid-template-columns: repeat(4, 1fr); } }
+
+/* side index: one line per work (long titles end in …, full name on hover),
+   and the links alternate between two close purples so neighbours read apart */
+.index-side li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.index-side li:nth-child(even) a { color: #c2a6ff; }
+.index-side li a[aria-current="page"], .index-side li a:hover { color: var(--on-mark); }
