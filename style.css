@@ -178,6 +178,15 @@ a:hover { background: var(--mark); color: var(--on-mark); }
 .events.compact .title { font-size: 15px; }
 .events.compact .where { color: var(--muted); }
 .events.compact .what { font-size: 14px; }
+
+/* event text a little softer than pure white (the city stays grey) */
+.events.compact li { color: #c6c6c2; }
+
+/* _upcoming slightly roomier, _previous a bit tighter */
+#upcoming li { padding: 5px 0 6px; }
+#upcoming .what { font-size: 15px; }
+.events.compact.past li { padding: 2px 0 2px; }
+.events.compact.past .what { font-size: 13.5px; }
 .events .tag { font-family: var(--mono); font-size: 11px; color: var(--link); }   /* [Live], [Release] … in purple */
 .events .city { color: var(--muted); }
 
