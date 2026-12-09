@@ -67,25 +67,25 @@
         <p>based in Berlin</p>
       </div>
 
-      <!-- EVENTS: newest first. Each <li> has data-end="YYYY-MM-DD" (the last day of the event).
-           Put new events in either list: events.js moves each one to _upcoming or _previous
-           by its date, so past events drop into _previous on their own.
+      <!-- EVENTS: each <li> has data-end="YYYY-MM-DD" (the last day of the event).
+           Put new events anywhere in either list: events.js moves each one to _upcoming or _previous
+           by its date and sorts them (_upcoming: next date on top; _previous: most recent on top).
            Tag in [brackets], then title, venue and city (only the city shows in grey).
            Wrap the text in <a href="..."> to make it a link. -->
       <section class="events-block">
         <h2 class="label">_upcoming</h2>
         <ul class="events compact" id="upcoming">
-        <li data-end="2027-05-05">
-          <span class="date">05.05.27</span>
-          <span class="what"><a href="https://www.facebook.com/events/1056165914146855"><span class="tag">[Live]</span> <span class="title">Improvised and Experimental nº 315 w/ esil &amp; Tom Varvill</span>, <span class="venue">Hošek Contemporary</span>, <span class="city">Berlin</span></a></span>
+        <li data-end="2027-01-25">
+          <span class="date">25.01.27</span>
+          <span class="what"><a href="https://www.ctm-festival.de/festival-2027/programme/schedule/event/portale-2027"><span class="tag">[Film Premiere]</span> <span class="title">CTM Festival</span>, <span class="venue">Zeiss-Großplanetarium</span>, <span class="city">Berlin</span></a></span>
         </li>
         <li data-end="2027-02-06">
           <span class="date">06.02.27</span>
           <span class="what"><span class="tag">[Live]</span> <span class="title">ZDB</span>, <span class="city">Lisboa</span></span>
         </li>
-        <li data-end="2027-01-25">
-          <span class="date">25.01.27</span>
-          <span class="what"><a href="https://www.ctm-festival.de/festival-2027/programme/schedule/event/portale-2027"><span class="tag">[Film Premiere]</span> <span class="title">CTM Festival</span>, <span class="venue">Zeiss-Großplanetarium</span>, <span class="city">Berlin</span></a></span>
+        <li data-end="2027-05-05">
+          <span class="date">05.05.27</span>
+          <span class="what"><a href="https://www.facebook.com/events/1056165914146855"><span class="tag">[Live]</span> <span class="title">Improvised and Experimental nº 315 w/ esil &amp; Tom Varvill</span>, <span class="venue">Hošek Contemporary</span>, <span class="city">Berlin</span></a></span>
         </li>
         </ul>
       </section>
@@ -181,7 +181,7 @@
     </nav>
   </footer>
 
-  <script src="events.js?v=55"></script>
+  <script src="events.js?v=56"></script>
   <script src="hero-feedback.js?v=55"></script>
 </body>
 </html>
